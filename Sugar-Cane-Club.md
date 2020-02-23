@@ -1,1 +1,1 @@
-The club in Harlem where it started. Great music and seemingly protected by the Mayor and organized crime (and so the police from both ends). Owned by [Ed Smalls].
+The club in Harlem where it started. Great music and seemingly protected by the Mayor and organized crime (and so the police from both ends). Owned by [[Ed Smalls]].
