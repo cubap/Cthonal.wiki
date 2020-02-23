@@ -1,3 +1,3 @@
-Owner of the [Sugar Cane Club].
+Owner of the [[Sugar Cane Club]].
 
-Known by [Max Vermogen].
+Known by [[Max Vermogen]].
